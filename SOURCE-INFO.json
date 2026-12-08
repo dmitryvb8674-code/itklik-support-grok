@@ -1,0 +1,28 @@
+{
+  "task_label": "1.7.15 RC5",
+  "actual_source": "Comfort Blue 1.7.20 RC1 development snapshot",
+  "source_commit": "0e45078a914bf6829f5d46ff06e2b7b8b0a15950",
+  "verified_git_blobs": {
+    "source/ai_gateway.php": "c93fd319193e709aacd0313d262cc92ec83f99f2",
+    "source/analytics.php": "22d13d93980d49aab6b48023bdde148e9392a108",
+    "source/api.php": "52631f0b2011520699f6db03cbc0baa40a4ce220",
+    "source/appearance_1720.php": "240af7d8b6b7b0b52e9329589d7056d09821aed6",
+    "source/cron.php": "0c47e21aeedfdd39ddc4eadbfb014208ea5cc4b0",
+    "source/email_layout.php": "a47667eaee5b129ff49cf60bc67e1129323d3f11",
+    "source/inc.php": "11fc143cd6b96a3a6bdc4a7bc45a697a08b3f585",
+    "source/index.html": "b5f13e9aded0828c2f5d3d1263e546c63e01e04f",
+    "source/max_bot.php": "4bff72a31334e1b1924d826e7caeadcbd00ce9a5",
+    "source/max_bot_schema.sql": "3f6c84f364be52b4edad70c8dafb9d8a95254c2b",
+    "source/max_dialog.php": "3898f8b08bca784e552f782c9509d77547ac51cb",
+    "source/max_notify.php": "cb3e577cd5b54f4942630a4f6509924a2821bc3e",
+    "source/max_webhook.php": "94d3beacbfaa7b161d62fc17decc32421aa2b999",
+    "source/rc65_guard.php": "26cb06babd596ab82d68aee7c7fec4b56246cccc",
+    "source/rc65_update.php": "fda599800746dfcd4f12ee0494cf99df7beb0589",
+    "source/rc6_core.php": "2f37f5a345f3e864815933f9ab5f14de9788f10d",
+    "source/ticket_intake.php": "6bc8438d255478d718a88014d20f88b150977008",
+    "docs/comfort-blue/DEMO-v4.html": "05bddefc34061d9c631df3b2b20af7f34ca27edb",
+    "docs/comfort-blue/reference-admin.webp": "e57a9f845920e6e8483b387fe7361a1c6260261b",
+    "START-HERE-GROK.md": "3ed29cf250d1fb83c3d59ff353910ed0cbbf862b"
+  },
+  "purpose": "Development handoff only; not a release or installer"
+}
